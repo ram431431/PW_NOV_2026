@@ -32,7 +32,7 @@ console.log(`Person's favourite colour: ${color}`);
 let currentyear: number = new Date().getFullYear();
 console.log(`Current year is: ${currentyear}`);
 
-let followers: number = 1000000;
+let followers: string = "1,000,000";
 console.log(`11. Number of followers on a social media platform: ${followers}`);
 
 let rating: number = 7.5;
