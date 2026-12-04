@@ -1,6 +1,8 @@
+// 1.Temperature of a city in degrees Celsius: 25.5
 let temperature: number = 25.5;
 console.log(`The temperature of city is ${temperature} degrees Celsius.`);
 
+// 2.Whether a customer has placed an order: true or false
 let hasplacedorder: boolean = true;
 if(hasplacedorder) {
     console.log("Order has been placed.");
@@ -8,57 +10,75 @@ if(hasplacedorder) {
     console.log("No order has been placed.");
 }
 
+//3.Person's phone number: "123-456-7890"
 let phonenumber: string = "123-456-7890";
 console.log(`The phone number is ${phonenumber}`);
 
+//4.Amount of money in a customer's bank account: 1000.50
 let money: number = 1000.50;
 console.log(`Amount of money in a customer's bank account: ${money}`);
 
+//5.Person's email address: "john.doe@example.com"
 let email: string = "john.doe@example.com";
 console.log(`Person's email address: ${email}`);
 
+//6.Coordinates of a location (latitude, longitude): 37.7749, -122.4194
 let coordinates: [number, number] = [37.7749, -122.4194];
 console.log(`Coordinates of location are: Latitude ${coordinates[0]}, Longitude ${coordinates[1]}`);
 
+//7.Person's marital status: true or false
 let maritalstatus: string = "true";
 console.log(`Marital status of the person is: ${maritalstatus}`);
 
+//8.Person's occupation: "Software Engineer"
 let occupation: string = "Software Engineer";
 console.log(`Person's occupation: ${occupation}`);
 
+//9.Person's favourite colour: "Blue"
 let color: string = "Blue";
 console.log(`Person's favourite colour: ${color}`);
 
+//10.Current year: 2023
 let currentyear: number = new Date().getFullYear();
 console.log(`Current year is: ${currentyear}`);
 
+//11.Number of followers on a social media platform: 1,000,000
 let followers: string = "1,000,000";
 console.log(`11. Number of followers on a social media platform: ${followers}`);
 
+//12.Rating of a movie: 7.5
 let rating: number = 7.5;
 console.log(`Rating of a movie: ${rating}`);
 
+//13.Person's blood type: 'A'
 let bloodtype: string = "A";
 console.log(`Person's blood type: ${bloodtype}`);
 
+//14.Title of a book: "To Kill a Mockingbird"
 let title: string = "To Kill a Mockingbird";
 console.log(`Title of a book: ${title}`);
 
+//15.Number of employees in a company: 500
 let employees: number = 500;
 console.log(`Number of employees in a company: ${employees}`);
 
+//16.Time of an event: 2:30 PM
 let time: string = "2:30 PM";
 console.log (`Current time is: ${time}`);
 
+//17.Name of a country: "United States"
 let country: string = "United States";
 console.log(`Name of a country: ${country}`);
 
+//18.Person's eye color: "Brown"
 let eyecolour: string = "Brown";
 console.log(`Person's eye colour: ${eyecolour}`);
 
+//19.Person's birthplace: "New York City"
 let birthplace: string = "New York City";
 console.log(`Person's birthplace: ${birthplace}`);
 
+//20. Distance between two cities: 200.5
 let distance: number = 200.5;
 console.log(`Distance between two cities: ${distance}`);
 
