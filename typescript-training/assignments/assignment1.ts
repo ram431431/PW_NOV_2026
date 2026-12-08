@@ -1,4 +1,4 @@
-// 1.Temperature of a city in degrees Celsius: 25.5
+// 1.Temperature of a city in degrees Celsius: 25.5 - Template Literal
 let temperature: number = 25.5;
 console.log(`The temperature of city is ${temperature} degrees Celsius.`);
 
@@ -11,8 +11,8 @@ if(hasplacedorder) {
 }
 
 //3.Person's phone number: "123-456-7890"
-let phonenumber: string = "123-456-7890";
-console.log(`The phone number is ${phonenumber}`);
+let phoneNumber: string = "123-456-7890";
+console.log(`The phone number is ${phoneNumber}`);
 
 //4.Amount of money in a customer's bank account: 1000.50
 let money: number = 1000.50;
@@ -27,8 +27,8 @@ let coordinates: [number, number] = [37.7749, -122.4194];
 console.log(`Coordinates of location are: Latitude ${coordinates[0]}, Longitude ${coordinates[1]}`);
 
 //7.Person's marital status: true or false
-let maritalstatus: string = "true";
-console.log(`Marital status of the person is: ${maritalstatus}`);
+let maritalStatus: string = "true";
+console.log(`Marital status of the person is: ${maritalStatus}`);
 
 //8.Person's occupation: "Software Engineer"
 let occupation: string = "Software Engineer";
@@ -39,8 +39,8 @@ let color: string = "Blue";
 console.log(`Person's favourite colour: ${color}`);
 
 //10.Current year: 2023
-let currentyear: number = new Date().getFullYear();
-console.log(`Current year is: ${currentyear}`);
+let currentYear: number = new Date().getFullYear();
+console.log(`Current year is: ${currentYear}`);
 
 //11.Number of followers on a social media platform: 1,000,000
 let followers: string = "1,000,000";
@@ -51,8 +51,8 @@ let rating: number = 7.5;
 console.log(`Rating of a movie: ${rating}`);
 
 //13.Person's blood type: 'A'
-let bloodtype: string = "A";
-console.log(`Person's blood type: ${bloodtype}`);
+let bloodType: string = "A";
+console.log(`Person's blood type: ${bloodType}`);
 
 //14.Title of a book: "To Kill a Mockingbird"
 let title: string = "To Kill a Mockingbird";
@@ -71,12 +71,12 @@ let country: string = "United States";
 console.log(`Name of a country: ${country}`);
 
 //18.Person's eye color: "Brown"
-let eyecolour: string = "Brown";
-console.log(`Person's eye colour: ${eyecolour}`);
+let eyeColour: string = "Brown";
+console.log(`Person's eye colour: ${eyeColour}`);
 
 //19.Person's birthplace: "New York City"
-let birthplace: string = "New York City";
-console.log(`Person's birthplace: ${birthplace}`);
+let birthPlace: string = "New York City";
+console.log(`Person's birthplace: ${birthPlace}`);
 
 //20. Distance between two cities: 200.5
 let distance: number = 200.5;
