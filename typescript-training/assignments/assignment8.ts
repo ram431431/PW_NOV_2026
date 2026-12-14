@@ -12,7 +12,7 @@ let occurences: number = 0;
 let indexes: number[] = [];
 
 // Find total number of occurrences and their indexes
-for (let i = 0; i < paragraph.length; i++) {
+for (let i: number = 0; i < paragraph.length; i++) {
     if (paragraph.substring(i, i + word.length) === word) {
         occurences++;
         indexes.push(i);
